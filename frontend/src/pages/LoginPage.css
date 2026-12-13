@@ -1,0 +1,104 @@
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f3f4f6;
+    padding: 20px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 32px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.login-card h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.login-card p {
+    color: #6b7280;
+    margin-top: 0;
+}
+
+.login-card label {
+    font-weight: 600;
+}
+
+.login-card input {
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.login-card button {
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.login-card button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.login-error {
+    padding: 10px;
+    background: #fee2e2;
+    color: #991b1b;
+    border-radius: 6px;
+}
+.login-container {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  position: relative;
+  background: #f5f7fb;
+  padding: 24px;
+}
+.auth-back {
+  position: absolute;
+  left: 28px;
+  top: 28px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: 0;
+  background: transparent;
+  color: #667085;
+}
+.login-card {
+  width: min(420px, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 34px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 12px 36px rgba(31, 41, 55, 0.08);
+}
+.auth-brand { color: #4f46e5; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.login-card h1 { margin: 4px 0 2px; color: #172033; font-size: 28px; }
+.login-card p { margin-bottom: 12px; color: #667085; font-size: 14px; }
+.login-card label { margin-top: 4px; color: #344054; font-size: 13px; font-weight: 600; }
+.login-card input { width: 100%; height: 44px; border: 1px solid #d0d5dd; border-radius: 8px; padding: 0 12px; color: var(--text); outline: none; }
+.login-card input:focus { border-color: #6366f1; box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12); }
+.login-card button[type="submit"] { height: 44px; margin-top: 12px; border: 0; border-radius: 8px; background: #4f46e5; color: white; font-weight: 700; }
+.auth-switch { border: 0; background: transparent; color: #4f46e5; font-size: 13px; margin-top: 6px; }
+.login-error { border-radius: 8px; background: #fff1f0; color: #b42318; padding: 10px 12px; font-size: 13px; }
